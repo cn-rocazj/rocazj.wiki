@@ -74,16 +74,27 @@ td
 bcjesus.github.ioadjesus.github.iobcjesus.topadjesus.topadbcjesus.top
 --
 https://vikingcabin.com/
+
 https://www.marxists.org/chinese/pdf/others.htm
+
 https://www.lzpanx.com/
+
 https://www.scribd.com/home
+
 https://unesdoc.unesco.org/
+
 https://www.ebook80.com/allBooks.html
+
 https://yabook.org/
+
 https://zlibrary-asia.se
+
 https://www.iyd.wang/
+
 https://epdf.pub/en/
+
 https://www.mobitushu.cn/
+
 https://www.pdfdrive.com/the-party-the-secret-world-of-chinas-communist-rulers-e157884903.html
 
 
