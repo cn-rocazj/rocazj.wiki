@@ -76,6 +76,7 @@ bcjesus.github.ioadjesus.github.iobcjesus.topadjesus.topadbcjesus.top
 维京小屋网站
 https://vikingcabin.com/
 
+[中文马克思主义文库](https://www.marxists.org/chinese/index.html)
 https://www.marxists.org/chinese/pdf/others.htm
 
 https://www.lzpanx.com/
