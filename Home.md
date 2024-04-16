@@ -82,7 +82,7 @@ https://www.marxists.org/chinese/pdf/others.htm
 【懒盘搜索(致力于免费提供夸克网盘、阿里云盘、迅雷网盘的资源搜索服务，聚合搜索)】
 https://www.lzpanx.com/
 
-【Scribd is a digital document library, with over 170M documents and counting. 上传五个新的文档下载你要的文档】
+【Scribd is a digital document library. 上传五个新的文档下载你要的文档】
 https://www.scribd.com/home
 
 【UNESCO UNESDOC Digital Library】
