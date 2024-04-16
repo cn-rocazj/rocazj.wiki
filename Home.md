@@ -79,7 +79,7 @@ https://vikingcabin.com/
 [中文马克思主义文库](https://www.marxists.org/chinese/index.html)
 https://www.marxists.org/chinese/pdf/others.htm
 
-懒盘搜索(致力于免费提供夸克网盘、阿里云盘、迅雷网盘的资源搜索服务)
+懒盘搜索(致力于免费提供夸克网盘、阿里云盘、迅雷网盘的资源搜索服务，聚合搜索)
 https://www.lzpanx.com/
 
 https://www.scribd.com/home
