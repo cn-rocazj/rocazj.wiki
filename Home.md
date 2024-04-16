@@ -73,16 +73,16 @@ td
 
 bcjesus.github.ioadjesus.github.iobcjesus.topadjesus.topadbcjesus.top
 --
-维京小屋网站
+【维京小屋网站】
 https://vikingcabin.com/
 
 [中文马克思主义文库](https://www.marxists.org/chinese/index.html)
 https://www.marxists.org/chinese/pdf/others.htm
 
-懒盘搜索(致力于免费提供夸克网盘、阿里云盘、迅雷网盘的资源搜索服务，聚合搜索)
+【懒盘搜索(致力于免费提供夸克网盘、阿里云盘、迅雷网盘的资源搜索服务，聚合搜索)】
 https://www.lzpanx.com/
 
-Scribd is a digital document library, with over 170M documents and counting. （可以上传五个新的文档来下载你要的文档）
+【Scribd is a digital document library, with over 170M documents and counting. （可以上传五个新的文档来下载你要的文档）】
 https://www.scribd.com/home
 
 https://unesdoc.unesco.org/
