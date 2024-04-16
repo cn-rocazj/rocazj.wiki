@@ -90,20 +90,20 @@ https://unesdoc.unesco.org/
 https://www.ebook80.com/allBooks.html
 
 https://yabook.org/
-
+【】
 【ZLibary Z-Library】
 https://zlibrary-asia.se
 
-爱悦读网（kindle电子书）
+【爱悦读网（kindle电子书）】
 https://www.iyd.wang/
 
-PDF FREE DOWNLOAD（比PDF-Drive书籍少一些）
+【PDF FREE DOWNLOAD（比PDF-Drive书籍少一些）】
 https://epdf.pub/en/
 
-欢迎访问mobi图书网
+【欢迎访问mobi图书网】
 https://www.mobitushu.cn/
 
-Give books away. Get books you want.（搜索英文书籍的好东东）
+【Give books away. Get books you want.（搜索英文书籍的好东东）】
 [PDF-Drive](https://www.pdfdrive.com)  
 https://www.pdfdrive.com/the-party-the-secret-world-of-chinas-communist-rulers-e157884903.html
 
