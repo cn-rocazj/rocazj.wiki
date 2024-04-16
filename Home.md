@@ -95,6 +95,7 @@ https://zlibrary-asia.se
 
 https://www.iyd.wang/
 
+PDF FREE DOWNLOAD（比PDF-Drive书籍少一些）
 https://epdf.pub/en/
 
 欢迎访问mobi图书网
