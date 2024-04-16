@@ -76,6 +76,9 @@ td
 
 [adjesus.github.io](http://adjesus.top/adjesus.github.io)  [bcjesus.top](https://bcjesus.top/)  [adjesus.top](https://adjesus.top/)   [adbcjesus.top](https://adbcjesus.top/)
 
+【熊猫搜索】
+https://xmsoushu.com/#/
+
 【热盘搜】
 http://www.repanso.com/
 
@@ -101,8 +104,6 @@ https://www.lzpanx.com/
 
 【Scribd is a digital document library. 上传五个新的文档下载你要的文档】
 https://www.scribd.com/home
-【熊猫搜索】
-https://xmsoushu.com/#/
 
 【UNESCO UNESDOC Digital Library】
 https://unesdoc.unesco.org/
