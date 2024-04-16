@@ -134,7 +134,8 @@ http://libgen.rs/
 
 【SoBooks-拥有各种类型的电子书和漫画】
 https://sobooks.cc/
-
+【鸠摩搜索】
+https://www.jiumodiary.com/
 
 <!--EndFragment-->
 </body>
