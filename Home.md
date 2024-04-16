@@ -71,8 +71,20 @@ td
 <body>
 <!--StartFragment-->
 
-bcjesus.github.ioadjesus.github.iobcjesus.topadjesus.topadbcjesus.top
+
 --
+
+
+[bcjesus.github.io](http://adjesus.top/bcjesus.github.io)
+
+[adjesus.github.io](http://adjesus.top/adjesus.github.io)
+
+[bcjesus.top](https://bcjesus.top/)
+
+[adjesus.top](https://adjesus.top/)
+
+[adbcjesus.top](https://adbcjesus.top/)
+
 【维京小屋网站】
 https://vikingcabin.com/
 
