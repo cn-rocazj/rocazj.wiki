@@ -87,6 +87,9 @@ http://www.repanso.com/
 【电子书之家，城盘通下载，需要解压密码】
 https://honeypdf.com/
 
+【学兔兔，每天只能免费下载几个资源】
+http://www.bzfxw.com/
+
 http://quickconnect.cn/peterhou 123456
 
 https://quickconnect.cn/panda4989
