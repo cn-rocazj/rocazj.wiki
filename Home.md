@@ -132,6 +132,9 @@ https://www.pdfdrive.com/the-party-the-secret-world-of-chinas-communist-rulers-e
 【[Library Genesis](http://libgen.rs/)】
 http://libgen.rs/
 
+【SoBooks-拥有各种类型的电子书和漫画】
+https://sobooks.cc/
+
 
 <!--EndFragment-->
 </body>
