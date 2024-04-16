@@ -93,7 +93,7 @@ https://yabook.org/
 
 https://zlibrary-asia.se
 
-爱悦读网
+爱悦读网（kindle电子书）
 https://www.iyd.wang/
 
 PDF FREE DOWNLOAD（比PDF-Drive书籍少一些）
