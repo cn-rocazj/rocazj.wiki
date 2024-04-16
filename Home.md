@@ -84,6 +84,8 @@ td
 【热盘搜】
 http://www.repanso.com/
 
+【电子书之家，城盘通下载，需要解压密码】
+https://honeypdf.com/
 
 http://quickconnect.cn/peterhou 123456
 
