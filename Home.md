@@ -75,6 +75,7 @@ td
 --
 
 [adjesus.github.io](http://adjesus.top/adjesus.github.io)  [bcjesus.top](https://bcjesus.top/)  [adjesus.top](https://adjesus.top/)   [adbcjesus.top](https://adbcjesus.top/)
+https://library.kiwix.org/#lang=zho&category=wikipedia
 
 【熊猫搜索】
 https://xmsoushu.com/#/
