@@ -101,6 +101,8 @@ https://www.lzpanx.com/
 
 【Scribd is a digital document library. 上传五个新的文档下载你要的文档】
 https://www.scribd.com/home
+【熊猫搜索】
+https://xmsoushu.com/#/
 
 【UNESCO UNESDOC Digital Library】
 https://unesdoc.unesco.org/
