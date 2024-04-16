@@ -129,6 +129,9 @@ https://www.mobitushu.cn/
 [PDF-Drive](https://www.pdfdrive.com)  
 https://www.pdfdrive.com/the-party-the-secret-world-of-chinas-communist-rulers-e157884903.html
 
+【[Library Genesis](http://libgen.rs/)】
+http://libgen.rs/
+
 
 <!--EndFragment-->
 </body>
