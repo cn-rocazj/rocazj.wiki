@@ -78,6 +78,9 @@ td
 
 【熊猫搜索】
 https://xmsoushu.com/#/
+【思想杂货铺】
+https://github.com/zmike1993/hello-world/wiki
+
 
 【热盘搜】
 http://www.repanso.com/
